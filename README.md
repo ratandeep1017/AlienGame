@@ -10,6 +10,10 @@ A classic 2D arcade space shooter built with **Python** and **Pygame**. Defend a
 ### Gameplay
 ![Gameplay](screenshots/gameplay.png)
 
+![Gameplay - Rocket Ship](screenshots/gameplay_2.png)
+
+![Gameplay - Fighter Ship & Earth Orbit](screenshots/gameplay_3.png)
+
 ## Features
 - **Randomized visuals each run:** Random space background (`images/bg/`), player ship (`images/ships/`), UFO variants, and colorful laser shots (`images/shots/`).
 - **Sound effects & music:** Looping background music, laser shot, explosion, and level-up audio (`sound/`).
